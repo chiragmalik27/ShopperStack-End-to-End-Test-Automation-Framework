@@ -1,0 +1,10 @@
+{
+    "default": {
+      "require": ["steps/*.js"],
+      "format": [
+        "progress",
+        "json:reports/report.json"
+      ],
+      "paths": ["features/*.feature"]
+    }
+  }

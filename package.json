@@ -12,6 +12,19 @@
     "@types/node": "^25.5.2"
   },
   "dependencies": {
+    "@cucumber/cucumber": "^12.8.2",
     "exceljs": "^4.4.0"
-  }
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chiragmalik27/Playwright_Week_2.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/chiragmalik27/Playwright_Week_2/issues"
+  },
+  "homepage": "https://github.com/chiragmalik27/Playwright_Week_2#readme"
 }
